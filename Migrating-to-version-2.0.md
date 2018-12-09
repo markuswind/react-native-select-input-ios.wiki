@@ -37,7 +37,7 @@ When you had custom styles in v1.0 you have to convert them like this:
 {
   buttonsTextStyle: {
     color: '#FFFFFF', // buttonsTextColor
-    size: 13 // buttonsTextSize
+    fontSize: 13 // buttonsTextSize
   },
   buttonsViewStyle: {
     backgroundColor: '#FFFFFF', // buttonsBackgroundColor
