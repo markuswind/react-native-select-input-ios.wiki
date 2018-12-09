@@ -1,3 +1,5 @@
+The following properties can be passed to the `SelectInput`.
+
 | **Prop**                  | **Type**           | **Default**               | **Description**                                 |
 |---------------------------|--------------------|---------------------------|-------------------------------------------------|
 | `mode`                    | `PropTypes.string` | 'dialog'                  | Picker mode on Android, 'dialog' or 'dropdown'  |
