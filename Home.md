@@ -6,5 +6,6 @@ This component has been made because there is no available component in React Na
 
 This wiki contains the follow pages:
 
+* [Methods](https://github.com/markuswind/react-native-select-input-ios/wiki/Methods)
 * [Migrating to version 2.0](https://github.com/markuswind/react-native-select-input-ios/wiki/Migrating-to-version-2.0)
 * [Properties](https://github.com/markuswind/react-native-select-input-ios/wiki/Properties)
