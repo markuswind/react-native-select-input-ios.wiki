@@ -1,5 +1,3 @@
-# Style properties
-
 The customization of styles was very limited in version 1.x.x, which is why passing full `style` objects has been added in version 2.x.x. But this addition comes with breaking changes, this chapter will explain how to migrate to version 2.0.
 
 **Properties in version 1.x.x**
