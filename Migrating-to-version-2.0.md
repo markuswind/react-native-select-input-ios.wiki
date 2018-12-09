@@ -20,7 +20,7 @@ In previous versions it was possible to have limited custom styles like this:
 From version 2.0 you are able to pass full style objects to the `KeyboardButtons`, `KeyboardButtonsView`, `Picker` and `PickerItem` like this:
 
 ```js
-// NOTE: these views are only show on iOS
+// NOTE: these views are only shown on iOS
 {
   buttonsTextStyle: {},
   buttonsViewStyle: {},
