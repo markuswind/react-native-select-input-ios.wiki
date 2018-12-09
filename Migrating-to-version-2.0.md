@@ -42,7 +42,7 @@ When you had custom styles in v1.0 you have to convert them like this:
   buttonsViewStyle: {
     backgroundColor: '#FFFFFF', // buttonsBackgroundColor
     borderColor: '#FFFFFF', // buttonsBorderColor
-    borderWidth: 0, // buttonsBorderWidth
+    borderBottomWidth: 0, // buttonsBorderWidth
   },
   pickerViewStyle: {
     backgroundColor: '#FFFFFF', // keyboardBackgroundColor
