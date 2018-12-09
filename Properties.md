@@ -2,6 +2,7 @@ The following properties can be passed to the `SelectInput`.
 
 | **Prop**                  | **Type**           | **Default**               | **Description**                                 |
 |---------------------------|--------------------|---------------------------|-------------------------------------------------|
+| `enabled`                | `PropTypes.bool`   | true                     | Wether the picker is enabled or not |
 | `mode`                    | `PropTypes.string` | 'dialog'                  | Picker mode on Android, 'dialog' or 'dropdown'  |
 | `value`                   | `PropTypes.any`    | undefined                 | initial selected value                          
 | `options`                 | `PropTypes.array`  | [{ value: 0: label: '0'}] | picker options
