@@ -9,7 +9,7 @@ The following properties can be passed to the `SelectInput`.
 | `cancelKeyText`           | `PropTypes.string` | 'Cancel'                  | text of cancel button in buttons bar            |
 | `submitKeyText`           | `PropTypes.string` | 'Done'                    | text of submit button in buttons bar
 | `style`                   | [View#style](https://facebook.github.io/react-native/docs/view.html#style "View#style") | undefined | The style of the input's view |
-| `labelStyle`              | [Text#style](https://facebook.github.io/react-native/docs/text.html#style "Text#style") | undefined | Style of the input's label |
+| `labelStyle`              | [Text#style (iOS)](https://facebook.github.io/react-native/docs/text.html#style "Text#style") [Picker#style (Android)](https://reactnative.dev/docs/picker-style-props) | undefined | Style of the input's label |
 | `buttonsTextStyle`  | [Text#style](https://facebook.github.io/react-native/docs/text.html#style "Text#style") | undefined                 | The style of the keyboard buttons (cancel/submit)                 |
 | `buttonsViewStyle`      | [View#style](https://facebook.github.io/react-native/docs/view.html#style "View#style") | undefined                 |  The style of the keyboard button bar
 | `pickerItemsStyle`  | [Text#style](https://facebook.github.io/react-native/docs/text.html#style "Text#style") | undefined                 | The style of the picker items                 |
